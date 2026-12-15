@@ -1,0 +1,50 @@
+{
+  "n_missing_fields": 22,
+  "max_missing_field": "n11",
+  "max_missing_rate": 8.72,
+  "grade_default_rate": {
+    "A": 6.04,
+    "B": 13.3,
+    "C": 22.5,
+    "D": 30.39,
+    "E": 38.43,
+    "F": 45.35,
+    "G": 49.7
+  },
+  "grade_spread": 43.66,
+  "date_range": [
+    "2007-06-01",
+    "2018-12-01"
+  ],
+  "monthly_records": 132,
+  "dti_default_rate": {
+    "<10": 14.93,
+    "10-20": 17.86,
+    "20-30": 22.96,
+    "30-40": 29.03,
+    "40-50": 32.61,
+    "50+": 30.31
+  },
+  "top_pos_corr": {
+    "interestRate": 0.259,
+    "dti": 0.085,
+    "loanAmnt": 0.065
+  },
+  "top_neg_corr": {
+    "ficoRangeLow": -0.131,
+    "ficoRangeHigh": -0.131,
+    "annualIncome": -0.043
+  },
+  "home_default_rate": {
+    "0": 17.15,
+    "1": 23.21,
+    "2": 20.78,
+    "3": 20.54,
+    "4": 15.15,
+    "5": 23.46
+  },
+  "term_default_rate": {
+    "3": 16.0,
+    "5": 32.36
+  }
+}

@@ -1,0 +1,22 @@
+# 原始数据与缓存（按 docs/DATA.md 自行获取）
+data/raw/
+*.parquet
+*.pkl
+*.npy
+*.log
+.env
+*.key
+*.pem
+
+# Python 运行产物
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+
+# 生成物
+outputs/
+screenshots/
+figures/generated/
+assets/echarts.min.js

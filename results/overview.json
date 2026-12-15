@@ -1,0 +1,83 @@
+{
+  "assets": [
+    {
+      "file": "train.csv",
+      "bytes": 174866396,
+      "MB": 166.77,
+      "md5_head16": "5386550e2debf793",
+      "rows": 800000
+    },
+    {
+      "file": "testA.csv",
+      "bytes": 43342822,
+      "MB": 41.33,
+      "md5_head16": "529afffdb50c58d7",
+      "rows": 200000
+    },
+    {
+      "file": "sample_submit.csv",
+      "bytes": 2200013,
+      "MB": 2.1,
+      "md5_head16": "ba19f92691df936c"
+    }
+  ],
+  "train_shape": [
+    800000,
+    47
+  ],
+  "testA_rows": 200000,
+  "default_rate": 19.9513,
+  "n_missing_fields": 22,
+  "top_missing": [
+    {
+      "field": "n11",
+      "missing": 69752,
+      "missing_rate": 8.72
+    },
+    {
+      "field": "employmentLength",
+      "missing": 46799,
+      "missing_rate": 5.85
+    },
+    {
+      "field": "n8",
+      "missing": 40271,
+      "missing_rate": 5.03
+    },
+    {
+      "field": "n7",
+      "missing": 40270,
+      "missing_rate": 5.03
+    },
+    {
+      "field": "n1",
+      "missing": 40270,
+      "missing_rate": 5.03
+    },
+    {
+      "field": "n2",
+      "missing": 40270,
+      "missing_rate": 5.03
+    },
+    {
+      "field": "n3",
+      "missing": 40270,
+      "missing_rate": 5.03
+    },
+    {
+      "field": "n5",
+      "missing": 40270,
+      "missing_rate": 5.03
+    },
+    {
+      "field": "n6",
+      "missing": 40270,
+      "missing_rate": 5.03
+    },
+    {
+      "field": "n14",
+      "missing": 40270,
+      "missing_rate": 5.03
+    }
+  ]
+}

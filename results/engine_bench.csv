@@ -1,0 +1,4 @@
+engine,seconds,peak_mem_MB,rows,cols,bytes
+pandas,4.179,359.8,800000,47,323509793
+polars,3.44,10.9,800000,47,293116923
+duckdb,4.248,1084.8,800000,47,315509793
